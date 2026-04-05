@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes emerge {
+      0%, 100% { transform: translateY(0); opacity: 0.3; }
+      50% { transform: translateY(-3px); opacity: 0.5; }
+    }
+    .thought-bubble { animation: emerge 3s ease-in-out infinite; }
+  </style>
+  <!-- 压下的想法 -->
+  <ellipse cx="40" cy="80" rx="20" ry="12" fill="rgba(176,122,72,0.04)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+  <!-- 浮出的真实想法 -->
+  <ellipse class="thought-bubble" cx="80" cy="50" rx="25" ry="15" fill="rgba(176,122,72,0.06)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <path d="M65 60 L55 75" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+  <!-- 上升的箭头 -->
+  <path d="M75 75 L80 65 L85 75" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+</svg>

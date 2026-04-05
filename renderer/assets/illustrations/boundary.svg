@@ -1,0 +1,21 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 0.4; }
+      50% { transform: scale(1.15); opacity: 0.25; }
+    }
+    .protective-ring {
+      animation: pulse 4s ease-in-out infinite;
+      transform-origin: center;
+    }
+  </style>
+  <!-- 简笔人形 -->
+  <circle cx="60" cy="48" r="10" fill="none" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.3"/>
+  <path d="M60 58 L60 82 M48 68 L60 60 L72 68 M52 95 L60 82 L68 95"
+        fill="none" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.25" stroke-linecap="round"/>
+  <!-- 保护圈 -->
+  <circle class="protective-ring" cx="60" cy="65" r="28"
+          fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+  <!-- 内部温暖光点 -->
+  <circle cx="60" cy="65" r="3" fill="rgba(176,122,72,0.08)"/>
+</svg>

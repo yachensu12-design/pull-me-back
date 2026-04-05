@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes close {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 0.2; }
+    }
+    .book { animation: close 4s ease-in-out infinite; }
+  </style>
+  <!-- 旧故事的书 -->
+  <rect class="book" x="35" y="35" width="50" height="60" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <line x1="60" y1="35" x2="60" y2="95" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+  <!-- 合上 -->
+  <path d="M35 35 L25 40 L25 100 L35 95" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.15"/>
+  <!-- 新的空白 -->
+  <ellipse cx="85" cy="75" rx="15" ry="10" fill="rgba(176,122,72,0.04)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+</svg>

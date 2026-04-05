@@ -1,0 +1,15 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes stand {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+    .presence { animation: stand 4s ease-in-out infinite; }
+  </style>
+  <!-- 站立的人 -->
+  <circle cx="60" cy="40" r="12" fill="none" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.3"/>
+  <path d="M60 52 L60 85" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <path d="M45 70 L60 60 L75 70" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+  <!-- 被看见的光 -->
+  <ellipse class="presence" cx="60" cy="25" rx="25" ry="8" fill="rgba(176,122,72,0.05)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.25"/>
+</svg>

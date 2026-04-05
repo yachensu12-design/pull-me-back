@@ -1,0 +1,284 @@
+{
+  "messages": [
+    {
+      "id": 1,
+      "category": "breathe",
+      "text": "你现在是安全的。说出你真正想要的，不会有人打你。",
+      "short": "你现在是安全的",
+      "illustration": "msg-1"
+    },
+    {
+      "id": 2,
+      "category": "breathe",
+      "text": "感受一下你的脚踩在地上。你不需要任何人确认你的存在。你在呼吸，所以你在这里。",
+      "short": "感受你的脚踩在地上",
+      "illustration": "msg-2"
+    },
+    {
+      "id": 3,
+      "category": "breathe",
+      "text": "你此刻脑子里的声音，是旧剧本在自动播放。你可以听到它，但不必服从它。",
+      "short": "旧剧本在自动播放",
+      "illustration": "msg-3"
+    },
+    {
+      "id": 4,
+      "category": "breathe",
+      "text": "你不需要通过痛苦来证明自己活着。你此刻的心跳就是证明。",
+      "short": "心跳就是活着的证明",
+      "illustration": "msg-4"
+    },
+    {
+      "id": 5,
+      "category": "breathe",
+      "text": "那个「也许」不是希望，是你的止痛药。你可以放下它。",
+      "short": "那个「也许」是止痛药",
+      "illustration": "msg-5"
+    },
+    {
+      "id": 6,
+      "category": "boundary",
+      "text": "你不需要让所有人都舒服。你自己舒不舒服也很重要。",
+      "short": "你舒不舒服也很重要",
+      "illustration": "msg-6"
+    },
+    {
+      "id": 7,
+      "category": "boundary",
+      "text": "今天你有没有在某个瞬间压下了自己的真实想法？下次试试不压。",
+      "short": "试试不压下真实想法",
+      "illustration": "msg-7"
+    },
+    {
+      "id": 8,
+      "category": "boundary",
+      "text": "你说「随便」的时候，你真正想要的是什么？",
+      "short": "「随便」时你想要什么",
+      "illustration": "msg-8"
+    },
+    {
+      "id": 9,
+      "category": "boundary",
+      "text": "「不」是一个完整的句子。你不需要为它附加理由。",
+      "short": "「不」是完整的句子",
+      "illustration": "msg-9"
+    },
+    {
+      "id": 10,
+      "category": "boundary",
+      "text": "你不回她消息并不会让世界塌掉。你也不会因此变成坏人。",
+      "short": "不回消息世界不会塌",
+      "illustration": "msg-10"
+    },
+    {
+      "id": 11,
+      "category": "choice",
+      "text": "你不是别无选择的小孩了。你有脚，你可以走。",
+      "short": "你有脚，你可以走",
+      "illustration": "msg-11"
+    },
+    {
+      "id": 12,
+      "category": "choice",
+      "text": "下次你想缩小需求的时候，问自己：如果我最好的朋友遇到这种事，我会让她将就吗？",
+      "short": "你会让最好的朋友将就吗",
+      "illustration": "msg-12"
+    },
+    {
+      "id": 13,
+      "category": "choice",
+      "text": "你不需要等他关上门才能转身。你可以在门还半开着的时候就走。",
+      "short": "门半开着也能走",
+      "illustration": "msg-13"
+    },
+    {
+      "id": 14,
+      "category": "choice",
+      "text": "你正在做和以前不一样的选择。哪怕只是多停留了一秒钟。这就是改变。",
+      "short": "多停留一秒就是改变",
+      "illustration": "msg-14"
+    },
+    {
+      "id": 15,
+      "category": "choice",
+      "text": "旧剧本要开机了。你看到了。看到本身就是力量。",
+      "short": "看到本身就是力量",
+      "illustration": "msg-15"
+    },
+    {
+      "id": 16,
+      "category": "ground",
+      "text": "你脚下有地板了。",
+      "short": "你脚下有地板了",
+      "illustration": "msg-16"
+    },
+    {
+      "id": 17,
+      "category": "ground",
+      "text": "你不需要先变好才值得被爱。你现在这个样子就够了。",
+      "short": "你现在这样就够了",
+      "illustration": "msg-17"
+    },
+    {
+      "id": 18,
+      "category": "ground",
+      "text": "那个「空」很可怕，但它不会杀死你。你上次碰到它的边缘，你还在。",
+      "short": "「空」不会杀死你",
+      "illustration": "msg-18"
+    },
+    {
+      "id": 19,
+      "category": "ground",
+      "text": "你不需要任何人的镜子。你存在，不是因为有人看到你，是因为你在呼吸。",
+      "short": "你存在因为你在呼吸",
+      "illustration": "msg-19"
+    },
+    {
+      "id": 20,
+      "category": "ground",
+      "text": "今天不需要分析任何东西。你可以只是在这里。",
+      "short": "你可以只是在这里",
+      "illustration": "msg-20"
+    },
+    {
+      "id": 21,
+      "category": "seen",
+      "text": "你不需要成为特别的那一个才会被看见。你站在那里就够了。",
+      "short": "你站在那里就够了",
+      "illustration": "msg-21"
+    },
+    {
+      "id": 22,
+      "category": "seen",
+      "text": "你追求独特性，不是因为虚荣。是因为从小到大，只有特别的时候才有人注意到你。但你已经不在那个家里了。",
+      "short": "你已经不在那个家里了",
+      "illustration": "msg-22"
+    },
+    {
+      "id": 23,
+      "category": "seen",
+      "text": "你的名字值得被记住。不是因为你做了什么，是因为你是你。",
+      "short": "你的名字值得被记住",
+      "illustration": "msg-23"
+    },
+    {
+      "id": 24,
+      "category": "seen",
+      "text": "你朋友说她爱你的时候，试着不要用「她只是客气」把这句话挡回去。让它多停留一秒钟。",
+      "short": "让爱多停留一秒",
+      "illustration": "msg-24"
+    },
+    {
+      "id": 25,
+      "category": "seen",
+      "text": "有人正在看着你。不是在审视你。只是在看你。",
+      "short": "有人只是在看你",
+      "illustration": "msg-25"
+    },
+    {
+      "id": 26,
+      "category": "release",
+      "text": "你小时候没有得到的东西，没有人能回到过去补上了。这很残忍。但承认这件事，是自由的开始。",
+      "short": "承认是自由的开始",
+      "illustration": "msg-26"
+    },
+    {
+      "id": 27,
+      "category": "release",
+      "text": "你不需要原谅他们。你可以一辈子不原谅，同时活得很好。",
+      "short": "不原谅也能活得很好",
+      "illustration": "msg-27"
+    },
+    {
+      "id": 28,
+      "category": "release",
+      "text": "你反复品味旧关系的时候，你不是在怀念他。你是在消费你自己创造的故事。你可以把那本精选集合上了。",
+      "short": "把那本精选集合上",
+      "illustration": "msg-28"
+    },
+    {
+      "id": 29,
+      "category": "release",
+      "text": "那个「也许他其实喜欢我」的念头——它不是希望，它是瘾。你可以让它过去。",
+      "short": "「也许」是瘾，让它过去",
+      "illustration": "msg-29"
+    },
+    {
+      "id": 30,
+      "category": "release",
+      "text": "你不是在放弃。你是在选择不再站在那扇半开的门前面了。",
+      "short": "选择不再站在半开的门前",
+      "illustration": "msg-30"
+    },
+    {
+      "id": 31,
+      "category": "connect",
+      "text": "如果你对他好之后他没有回应，你心里的那个刺痛——那不是因为你付出了太多，是因为你给出的不是真心，是一张等待兑现的支票。",
+      "short": "你给出的不是真心",
+      "illustration": "msg-31"
+    },
+    {
+      "id": 32,
+      "category": "connect",
+      "text": "你用金额衡量自己的价值时，其实是在用唯一不会骗你的货币来填一个童年就存在的洞。但那个洞不是用钱填的。",
+      "short": "那个洞不是用钱填的",
+      "illustration": "msg-32"
+    },
+    {
+      "id": 33,
+      "category": "connect",
+      "text": "你被trigger的时候，在责备自己之前先问一句：如果这件事发生在你最好的朋友身上，你会觉得是她的问题吗？",
+      "short": "你会觉得是好朋友的问题吗",
+      "illustration": "msg-33"
+    },
+    {
+      "id": 34,
+      "category": "connect",
+      "text": "你想对别人好的时候，停三秒钟问自己：如果我不做这件事，我在怕什么？",
+      "short": "问自己：不做，我在怕什么",
+      "illustration": "msg-34"
+    },
+    {
+      "id": 35,
+      "category": "connect",
+      "text": "你正在学习一种你从来没有体验过的东西——被温和对待时不逃跑。这需要时间。",
+      "short": "被温和对待时不逃跑",
+      "illustration": "msg-35"
+    },
+    {
+      "id": 36,
+      "category": "connect",
+      "text": "安稳不是无聊。它只是一种你还不认识的爱的形状。",
+      "short": "安稳是一种爱的形状",
+      "illustration": "msg-36"
+    },
+    {
+      "id": 37,
+      "category": "connect",
+      "text": "那个让你心跳加速的人不一定是对的人。也许他只是触发了你的旧伤口。",
+      "short": "心跳加速不一定是爱",
+      "illustration": "msg-37"
+    },
+    {
+      "id": 38,
+      "category": "connect",
+      "text": "你今天有没有做了一件「不宜人」的事？如果有——世界没有塌，对吧？",
+      "short": "做「不宜人」的事",
+      "illustration": "msg-38"
+    },
+    {
+      "id": 39,
+      "category": "connect",
+      "text": "你的身体是你存在的最基本的证据。去喝一杯温水。不是因为你渴了，是因为你值得被好好对待。",
+      "short": "你值得被好好对待",
+      "illustration": "msg-39"
+    },
+    {
+      "id": 40,
+      "category": "connect",
+      "text": "你不是一个人在经历这些。",
+      "short": "你不是一个人",
+      "illustration": "msg-40"
+    }
+  ]
+}

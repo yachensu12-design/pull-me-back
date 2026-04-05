@@ -1,0 +1,15 @@
+{
+  "name": "pull-me-back",
+  "version": "1.0.0",
+  "description": "每小时推送心理覆写语句的桌面小插件",
+  "main": "main.js",
+  "scripts": {
+    "start": "node_modules/electron/dist/electron",
+    "dev": "node_modules/electron/dist/electron . --dev"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}

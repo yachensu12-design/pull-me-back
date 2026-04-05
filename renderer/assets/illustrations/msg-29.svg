@@ -1,0 +1,15 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes fade-addiction {
+      0%, 100% { opacity: 0.5; }
+      50% { opacity: 0.2; }
+    }
+    .addiction { animation: fade-addiction 4s ease-in-out infinite; }
+  </style>
+  <!-- "也许" 气泡 -->
+  <ellipse class="addiction" cx="60" cy="40" rx="35" ry="20" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="60" y="45" font-size="14" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.35" text-anchor="middle">...</text>
+  <!-- 让它过去 -->
+  <path d="M85 50 Q100 60 95 80" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+  <circle cx="95" cy="85" r="8" fill="rgba(176,122,72,0.05)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.25"/>
+</svg>

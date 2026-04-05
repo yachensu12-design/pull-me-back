@@ -1,0 +1,15 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes fade {
+      0%, 100% { opacity: 0.6; }
+      50% { opacity: 0.2; }
+    }
+    .maybe { animation: fade 5s ease-in-out infinite; }
+  </style>
+  <!-- 问号形状淡化 -->
+  <text class="maybe" x="60" y="55" font-size="40" fill="none" stroke="#2E2720" stroke-width="1"
+        stroke-opacity="0.3" text-anchor="middle" font-family="serif">?</text>
+  <!-- 放下的手 -->
+  <path d="M40 85 Q60 95 80 85" fill="none" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.25"/>
+  <path d="M45 80 L40 88 M60 82 L60 90 M75 80 L80 88" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+</svg>

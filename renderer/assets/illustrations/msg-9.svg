@@ -1,0 +1,14 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes firm {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    .no-word { animation: firm 3s ease-in-out infinite; transform-origin: center; }
+  </style>
+  <!-- 句号 -->
+  <circle class="no-word" cx="60" cy="55" r="15" fill="none" stroke="#2E2720" stroke-width="2" stroke-opacity="0.35"/>
+  <circle cx="60" cy="55" r="4" fill="#2E2720" fill-opacity="0.4"/>
+  <!-- 完整的圆 -->
+  <circle cx="60" cy="85" r="8" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+</svg>

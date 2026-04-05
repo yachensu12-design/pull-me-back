@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes hole {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.5; }
+    }
+    .void { animation: hole 5s ease-in-out infinite; }
+  </style>
+  <!-- 硬币堆 -->
+  <ellipse cx="40" cy="75" rx="15" ry="5" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <ellipse cx="40" cy="70" rx="15" ry="5" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <ellipse cx="40" cy="65" rx="15" ry="5" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <!-- 填不了的洞 -->
+  <ellipse class="void" cx="80" cy="65" rx="20" ry="25" fill="rgba(176,122,72,0.03)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <line x1="70" y1="50" x2="90" y2="80" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.15"/>
+</svg>

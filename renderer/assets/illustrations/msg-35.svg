@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes learn {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    .growth { animation: learn 5s ease-in-out infinite; transform-origin: center; }
+  </style>
+  <!-- 学习的新芽 -->
+  <path class="growth" d="M60 95 Q55 75 50 60 Q45 45 60 35 Q75 45 70 60 Q65 75 60 95" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <!-- 叶子 -->
+  <ellipse cx="50" cy="55" rx="8" ry="12" fill="rgba(176,122,72,0.04)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.25"/>
+  <ellipse cx="70" cy="55" rx="8" ry="12" fill="rgba(176,122,72,0.04)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.25"/>
+  <!-- 需要时间 -->
+  <circle cx="60" cy="30" r="6" fill="rgba(176,122,72,0.06)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.3"/>
+</svg>

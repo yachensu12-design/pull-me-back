@@ -1,0 +1,11 @@
+{
+  "pushInterval": 60,
+  "opacity": 100,
+  "autoStart": false,
+  "notificationEnabled": true,
+  "quietHours": {
+    "enabled": false,
+    "start": "23:00",
+    "end": "08:00"
+  }
+}

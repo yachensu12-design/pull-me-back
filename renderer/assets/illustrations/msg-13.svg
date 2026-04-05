@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes open-door {
+      0%, 100% { transform: scaleX(1); }
+      50% { transform: scaleX(0.8); }
+    }
+    .door { animation: open-door 4s ease-in-out infinite; transform-origin: left center; }
+  </style>
+  <!-- 门框 -->
+  <rect x="40" y="25" width="40" height="70" fill="none" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.25"/>
+  <!-- 半开的门 -->
+  <line class="door" x1="80" y1="25" x2="80" y2="95" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <!-- 人影转身 -->
+  <circle cx="60" cy="50" r="8" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <path d="M60 58 L60 75 M55 85 L60 75 L65 85" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+</svg>

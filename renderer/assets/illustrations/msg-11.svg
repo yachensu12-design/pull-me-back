@@ -1,0 +1,15 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes walk {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(5px); }
+    }
+    .feet { animation: walk 2s ease-in-out infinite; }
+  </style>
+  <!-- 门 -->
+  <rect x="35" y="25" width="50" height="70" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <line x1="35" y1="25" x2="60" y2="60" stroke="#2E2720" stroke-width="1" stroke-opacity="0.15"/>
+  <!-- 走的脚 -->
+  <ellipse class="feet" cx="55" cy="95" rx="10" ry="5" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <ellipse class="feet" cx="75" cy="95" rx="10" ry="5" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3" style="animation-delay: 1s"/>
+</svg>

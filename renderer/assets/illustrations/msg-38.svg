@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes stand-firm {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+    .world-intact { animation: stand-firm 4s ease-in-out infinite; }
+  </style>
+  <!-- 不宜人的行为 -->
+  <path d="M45 65 Q60 55 75 65" fill="none" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.3"/>
+  <circle cx="45" cy="65" r="6" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.25"/>
+  <circle cx="75" cy="65" r="6" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.25"/>
+  <!-- 世界还在 -->
+  <ellipse class="world-intact" cx="60" cy="90" rx="35" ry="10" fill="rgba(176,122,72,0.04)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <line x1="25" y1="90" x2="95" y2="90" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.35"/>
+</svg>

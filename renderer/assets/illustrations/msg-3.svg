@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes float {
+      0%, 100% { transform: translateY(0); opacity: 0.4; }
+      50% { transform: translateY(-5px); opacity: 0.6; }
+    }
+    .thought { animation: float 3s ease-in-out infinite; }
+  </style>
+  <!-- 头部轮廓 -->
+  <circle cx="60" cy="50" r="20" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <!-- 旧剧本飘走 -->
+  <path class="thought" d="M85 40 Q95 35 100 40" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.3"/>
+  <path class="thought" d="M88 50 Q98 48 105 52" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.25" style="animation-delay: 0.5s"/>
+  <!-- 耳朵聆听 -->
+  <path d="M40 45 Q35 50 40 55" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+</svg>

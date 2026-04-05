@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes enough {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    .self { animation: enough 3s ease-in-out infinite; transform-origin: center; }
+  </style>
+  <!-- 现在的自己 -->
+  <circle class="self" cx="60" cy="50" r="20" fill="none" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.3"/>
+  <!-- 完整的圆 -->
+  <circle cx="60" cy="50" r="12" fill="rgba(176,122,72,0.06)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <!-- 够了 -->
+  <text x="60" y="85" font-size="12" fill="none" stroke="#2E2720" stroke-width="0.8"
+        stroke-opacity="0.3" text-anchor="middle">·</text>
+</svg>

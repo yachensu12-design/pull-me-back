@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes pause {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+    .stop { animation: pause 3s ease-in-out infinite; }
+  </style>
+  <!-- 停下的手 -->
+  <path d="M40 85 Q50 75 60 80 L70 78" fill="none" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.3"/>
+  <!-- 三秒 -->
+  <circle class="stop" cx="85" cy="50" r="18" fill="rgba(176,122,72,0.05)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.35"/>
+  <text x="85" y="55" font-size="12" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.4" text-anchor="middle">3</text>
+  <!-- 恐惧的阴影 -->
+  <path d="M85 75 Q85 90 75 95" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+</svg>

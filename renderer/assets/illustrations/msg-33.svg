@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes gentle-ask {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.5; }
+    }
+    .friend-view { animation: gentle-ask 4s ease-in-out infinite; }
+  </style>
+  <!-- 两个座位 -->
+  <circle cx="35" cy="60" r="15" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <circle class="friend-view" cx="85" cy="60" r="15" fill="rgba(176,122,72,0.05)" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.35"/>
+  <!-- 问号 -->
+  <text x="60" y="40" font-size="20" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3" text-anchor="middle">?</text>
+  <!-- 连接线 -->
+  <line x1="50" y1="60" x2="70" y2="60" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+</svg>

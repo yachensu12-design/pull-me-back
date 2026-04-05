@@ -1,0 +1,31 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes drift {
+      0% { transform: translateX(0); }
+      50% { transform: translateX(3px); }
+      100% { transform: translateX(0); }
+    }
+    .ground-texture {
+      animation: drift 6s ease-in-out infinite;
+    }
+  </style>
+  <!-- 地面 -->
+  <line x1="20" y1="95" x2="100" y2="95" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.25"/>
+  <!-- 地面纹理 -->
+  <g class="ground-texture">
+    <path d="M25 95 Q35 92 45 95 M55 95 Q65 91 75 95 M85 95 Q92 93 95 95"
+          fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+  </g>
+  <!-- 双脚 -->
+  <ellipse cx="50" cy="88" rx="7" ry="4" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <ellipse cx="70" cy="88" rx="7" ry="4" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <!-- 腿部 -->
+  <path d="M50 84 L50 65 M70 84 L70 65"
+        fill="none" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.25" stroke-linecap="round"/>
+  <!-- 身体轮廓 -->
+  <path d="M45 65 L75 65 M60 45 L60 65"
+        fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+  <circle cx="60" cy="40" r="10" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <!-- 温暖填充 -->
+  <ellipse cx="60" cy="88" rx="25" ry="8" fill="rgba(176,122,72,0.04)"/>
+</svg>

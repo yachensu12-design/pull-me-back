@@ -1,0 +1,15 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes just-be {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.5; }
+    }
+    .here { animation: just-be 4s ease-in-out infinite; }
+  </style>
+  <!-- 坐着的轮廓 -->
+  <circle cx="60" cy="45" r="12" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <path d="M60 57 L55 75 L45 85" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+  <path d="M60 57 L65 75 L75 85" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+  <!-- 在这里 -->
+  <ellipse class="here" cx="60" cy="90" rx="20" ry="6" fill="rgba(176,122,72,0.04)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+</svg>

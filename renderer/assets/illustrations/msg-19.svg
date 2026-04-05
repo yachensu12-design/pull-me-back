@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes breathe-self {
+      0%, 100% { transform: scale(1); opacity: 0.4; }
+      50% { transform: scale(1.1); opacity: 0.6; }
+    }
+    .exist { animation: breathe-self 3s ease-in-out infinite; transform-origin: center; }
+  </style>
+  <!-- 没有镜子 -->
+  <rect x="25" y="30" width="30" height="50" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.15"/>
+  <line x1="25" y1="30" x2="55" y2="80" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.1"/>
+  <!-- 自己存在 -->
+  <circle class="exist" cx="80" cy="55" r="18" fill="rgba(176,122,72,0.06)" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.35"/>
+  <!-- 呼吸 -->
+  <path d="M75 55 Q80 50 85 55" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.25"/>
+</svg>

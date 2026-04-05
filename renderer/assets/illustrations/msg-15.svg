@@ -1,0 +1,15 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes eye {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.7; }
+    }
+    .vision { animation: eye 3s ease-in-out infinite; }
+  </style>
+  <!-- 眼睛 -->
+  <ellipse cx="60" cy="55" rx="25" ry="15" fill="none" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.3"/>
+  <circle class="vision" cx="60" cy="55" r="8" fill="rgba(176,122,72,0.06)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.4"/>
+  <!-- 看见的光芒 -->
+  <line x1="35" y1="40" x2="45" y2="50" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+  <line x1="85" y1="40" x2="75" y2="50" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+</svg>

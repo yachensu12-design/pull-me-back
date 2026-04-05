@@ -1,0 +1,15 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes compare {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+    .friend { animation: compare 3s ease-in-out infinite; }
+  </style>
+  <!-- 两个并排的座位 -->
+  <rect x="20" y="50" width="30" height="35" rx="3" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+  <rect class="friend" x="70" y="50" width="30" height="35" rx="3" fill="rgba(176,122,72,0.05)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <!-- 箭头指向朋友 -->
+  <path d="M55 67 L65 67" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <path d="M62 64 L65 67 L62 70" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+</svg>

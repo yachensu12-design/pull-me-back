@@ -1,0 +1,14 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes free {
+      0%, 100% { transform: translateY(0); opacity: 0.3; }
+      50% { transform: translateY(-5px); opacity: 0.5; }
+    }
+    .freedom { animation: free 5s ease-in-out infinite; }
+  </style>
+  <!-- 过去的空洞 -->
+  <ellipse cx="40" cy="70" rx="20" ry="25" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.15"/>
+  <line x1="25" y1="50" x2="55" y2="90" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.1"/>
+  <!-- 自由的开始 -->
+  <path class="freedom" d="M75 60 Q85 50 90 60 Q95 70 85 80 Q75 90 70 80 Q65 70 75 60" fill="rgba(176,122,72,0.06)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+</svg>

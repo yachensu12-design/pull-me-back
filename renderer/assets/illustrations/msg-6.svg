@@ -1,0 +1,15 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes balance {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(2deg); }
+    }
+    .scale { animation: balance 4s ease-in-out infinite; transform-origin: center 70px; }
+  </style>
+  <!-- 天平 -->
+  <line x1="60" y1="30" x2="60" y2="70" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.3"/>
+  <line class="scale" x1="30" y1="70" x2="90" y2="70" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <!-- 两边托盘 -->
+  <path d="M25 70 L35 70 L32 80 L28 80 Z" fill="rgba(176,122,72,0.06)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+  <path d="M85 70 L95 70 L92 80 L88 80 Z" fill="rgba(176,122,72,0.06)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+</svg>

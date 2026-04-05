@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes edge {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 0.4; }
+    }
+    .void { animation: edge 5s ease-in-out infinite; }
+  </style>
+  <!-- 深渊边缘 -->
+  <ellipse class="void" cx="60" cy="85" rx="40" ry="15" fill="rgba(176,122,72,0.03)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <!-- 人站在边缘 -->
+  <circle cx="60" cy="55" r="10" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <path d="M60 65 L60 80" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <!-- 还在 -->
+  <circle cx="60" cy="45" r="3" fill="rgba(176,122,72,0.1)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.3"/>
+</svg>

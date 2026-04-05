@@ -1,0 +1,17 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes recognize {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+    .shape { animation: recognize 4s ease-in-out infinite; }
+  </style>
+  <!-- 安稳的形状 -->
+  <ellipse class="shape" cx="60" cy="55" rx="30" ry="20" fill="rgba(176,122,72,0.05)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <!-- 不是无聊 -->
+  <path d="M45 55 Q60 45 75 55" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <circle cx="45" cy="55" r="4" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+  <circle cx="75" cy="55" r="4" fill="none" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+  <!-- 爱的形状 -->
+  <path d="M60 85 Q55 80 60 75 Q65 80 60 85" fill="rgba(176,122,72,0.08)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.3"/>
+</svg>

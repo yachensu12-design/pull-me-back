@@ -1,0 +1,14 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes name-glow {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+    .name { animation: name-glow 3s ease-in-out infinite; }
+  </style>
+  <!-- 名字标签 -->
+  <rect class="name" x="35" y="45" width="50" height="30" rx="4" fill="rgba(176,122,72,0.05)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <line x1="45" y1="60" x2="75" y2="60" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.35"/>
+  <!-- 底部光 -->
+  <ellipse cx="60" cy="90" rx="30" ry="8" fill="rgba(176,122,72,0.03)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      25% { transform: scale(1.1); }
+      50% { transform: scale(1); }
+      75% { transform: scale(1.05); }
+    }
+    .heart { animation: heartbeat 1.5s ease-in-out infinite; transform-origin: center; }
+  </style>
+  <!-- 简笔人形 -->
+  <circle cx="60" cy="40" r="12" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <path d="M60 52 L60 85" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+  <!-- 心跳 -->
+  <path class="heart" d="M50 65 Q60 55 70 65 Q80 55 70 75 Q60 85 50 75 Q40 85 50 65"
+        fill="rgba(176,122,72,0.08)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+</svg>

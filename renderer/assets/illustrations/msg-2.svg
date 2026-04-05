@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); opacity: 0.4; }
+      50% { transform: scale(1.2); opacity: 0.2; }
+    }
+    .breath { animation: breathe 4s ease-in-out infinite; transform-origin: center; }
+  </style>
+  <!-- 双脚踩地 -->
+  <ellipse cx="45" cy="85" rx="12" ry="6" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <ellipse cx="75" cy="85" rx="12" ry="6" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <!-- 地面 -->
+  <line x1="20" y1="90" x2="100" y2="90" stroke="#2E2720" stroke-width="1.2" stroke-opacity="0.25"/>
+  <!-- 呼吸圈 -->
+  <circle class="breath" cx="60" cy="55" r="15" fill="rgba(176,122,72,0.06)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.2"/>
+</svg>

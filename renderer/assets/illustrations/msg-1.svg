@@ -1,0 +1,15 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes shield-pulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+    .shield { animation: shield-pulse 3s ease-in-out infinite; }
+  </style>
+  <!-- 说话的气泡 -->
+  <ellipse cx="60" cy="45" rx="25" ry="15" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <path d="M50 57 L45 70 L55 58" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <!-- 保护盾 -->
+  <path class="shield" d="M60 75 Q40 75 40 55 Q40 35 60 30 Q80 35 80 55 Q80 75 60 75"
+        fill="rgba(176,122,72,0.05)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+</svg>

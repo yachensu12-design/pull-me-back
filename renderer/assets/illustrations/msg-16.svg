@@ -1,0 +1,14 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes stable {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 0.6; }
+    }
+    .floor { animation: stable 4s ease-in-out infinite; }
+  </style>
+  <!-- 地板 -->
+  <rect class="floor" x="15" y="75" width="90" height="25" fill="rgba(176,122,72,0.04)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <!-- 双脚踏实 -->
+  <ellipse cx="45" cy="75" rx="12" ry="6" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+  <ellipse cx="75" cy="75" rx="12" ry="6" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.3"/>
+</svg>

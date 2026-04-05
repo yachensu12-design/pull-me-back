@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes heartbeat-fast {
+      0%, 100% { transform: scale(1); }
+      25% { transform: scale(1.15); }
+      50% { transform: scale(1); }
+      75% { transform: scale(1.1); }
+    }
+    .wound { animation: heartbeat-fast 1.2s ease-in-out infinite; transform-origin: center; }
+  </style>
+  <!-- 心跳 -->
+  <path class="wound" d="M40 60 Q50 40 60 60 Q70 40 80 60 L70 70 L60 80 L50 70 Z" fill="rgba(176,122,72,0.06)" stroke="#2E2720" stroke-width="1" stroke-opacity="0.35"/>
+  <!-- 不一定是爱 -->
+  <circle cx="60" cy="30" r="12" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+  <line x1="52" y1="22" x2="68" y2="38" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+</svg>

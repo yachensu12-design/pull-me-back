@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes sting {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+    .pain { animation: sting 3s ease-in-out infinite; }
+  </style>
+  <!-- 给出去的手 -->
+  <path d="M30 70 Q40 60 50 65" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.25"/>
+  <ellipse cx="55" cy="65" rx="12" ry="8" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+  <!-- 刺痛 -->
+  <path class="pain" d="M65 55 L70 45 M70 60 L78 50 M75 68 L85 62" fill="none" stroke="#2E2720" stroke-width="1" stroke-opacity="0.35"/>
+  <!-- 支票形状 -->
+  <rect class="pain" x="75" y="35" width="25" height="15" fill="rgba(176,122,72,0.04)" stroke="#2E2720" stroke-width="0.8" stroke-opacity="0.25"/>
+</svg>

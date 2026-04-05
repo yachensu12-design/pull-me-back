@@ -1,0 +1,17 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes reveal {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 0.6; }
+    }
+    .truth { animation: reveal 4s ease-in-out infinite; }
+  </style>
+  <!-- "随便" 字样淡化 -->
+  <text x="60" y="40" font-size="18" fill="none" stroke="#2E2720" stroke-width="0.8"
+        stroke-opacity="0.2" text-anchor="middle">随便</text>
+  <!-- 问号浮现 -->
+  <text class="truth" x="60" y="75" font-size="30" fill="none" stroke="#2E2720" stroke-width="1"
+        stroke-opacity="0.35" text-anchor="middle" font-family="serif">?</text>
+  <!-- 光芒 -->
+  <line x1="60" y1="85" x2="60" y2="95" stroke="#2E2720" stroke-width="1" stroke-opacity="0.2"/>
+</svg>
